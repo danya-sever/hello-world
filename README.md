@@ -1,2 +1,3 @@
-# hello-world
-The new project idk
+"""
+Встречают по README
+"""
